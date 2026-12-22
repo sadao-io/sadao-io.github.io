@@ -2,7 +2,7 @@
 product: kbeasyreach
 kind: privacy
 description: KBEasyReach collects no data. What the keyboard and the app keep on your iPhone, and how to erase it.
-effective: December 22, 2026
+effective: December 23, 2026
 ---
 
 KBEasyReach collects no data. It has no account, ads, analytics or tracking, and no third-party code.
@@ -26,6 +26,15 @@ iPhone. The audio isn't kept, and the text passes to the keyboard through the sh
 text is typed or the session ends. KBEasyReach never connects to the network, with Full Access or without; the first time,
 iOS may download Apple's Thai speech model.
 
+**Translate**, from version 1.3.0, is optional and off until you turn it on. When you tap Translate, the keyboard passes the
+text before the cursor to Apple's translation, which works on your iPhone. KBEasyReach keeps neither the text nor the
+translation. If your iPhone doesn't have Thai and English yet, iOS asks you, then downloads them from Apple once. Apple says
+it may collect usage and performance data about its translation, such as which app used it and the two languages, but not the
+text.
+
+**Swipe typing**, from version 1.3.0, is optional and off until you turn it on. The path your finger takes isn't kept. The
+word it types is learned like any other, only while Word suggestions is on.
+
 **The app** remembers whether you've seen its guide, and checks iOS's list of keyboards to see whether KBEasyReach is on.
 Keyboard settings sends your choices to the keyboard through a text field on that screen. None of this leaves your iPhone.
 
@@ -34,7 +43,8 @@ name or payment details.
 
 **Your choices.** Turn off Word suggestions in Keyboard settings to stop the learning and the reading of Text Replacements
 and names. Forget Learned Words erases what the keyboard has learned, and deleting the app erases everything. Turning off
-Allow Full Access, or the app's microphone access in Settings, stops voice typing.
+Allow Full Access, or the app's microphone access in Settings, stops voice typing. Turn off Translate or
+Swipe typing in Keyboard settings at any time.
 
 **Changes** to this policy will be posted here with a new date.
 

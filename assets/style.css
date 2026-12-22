@@ -127,8 +127,9 @@ a.button:hover { opacity: 0.8; }
 [data-layout="split"] .space.second { flex-grow: 4; margin: 0 3px; opacity: 1; }
 .glyph { width: 1.2em; vertical-align: -0.22em; }
 .row svg { width: 20px; }
-.row [data-key] svg { width: 23px; flex: none; }
+.row [data-key] svg { width: 1.5em; flex: none; overflow: visible; }
 .row svg, .glyph { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+symbol text { font-size: 20px; fill: currentColor; stroke: none; }
 
 /* The three lines from the app's icon, on the side the keys came from */
 .trail { position: absolute; top: 50%; left: 0; width: 38%; padding: 0 14px 0 0; transform: translateY(-50%); display: grid; gap: 14px; justify-items: end; transition: opacity 0.2s; }
@@ -200,7 +201,7 @@ a.button:hover { opacity: 0.8; }
   .row b { margin: 0 2px; border-radius: 5px; font-size: 1.125rem; }
   .row .two { font-size: 0.8125rem; }
   .row svg { width: 17px; }
-  .row [data-key] svg { width: 23px; }
+  .row [data-key] svg { width: 1.5em; }
   [data-layout="split"] .space.second { margin: 0 2px; }
   .facts, .features { grid-template-columns: 1fr; gap: 12px; }
 }

@@ -1,6 +1,6 @@
 # The words the layouts use, in each language.
 en:
-  home_title: "Sadao: apps for iPhone"
+  home_title: Sadao
   intro: Apps
   description: Apps by Sadao, with their support pages and privacy policies.
   about: About the app
@@ -22,7 +22,7 @@ en:
   home: Sadao home
   skip: Skip to content
 th:
-  home_title: "Sadao: แอปสำหรับ iPhone"
+  home_title: Sadao
   intro: แอป
   description: แอปโดย Sadao พร้อมหน้าช่วยเหลือและนโยบายความเป็นส่วนตัวของแต่ละแอป
   about: เกี่ยวกับแอป

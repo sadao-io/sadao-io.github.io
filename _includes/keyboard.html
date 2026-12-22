@@ -19,7 +19,7 @@
         {%- if forloop.last %}<b data-do="shift"><svg viewBox="0 0 24 24"><path d="M12 4 4 12.5h4.2V19h7.6v-6.5H20z"/></svg></b>{% assign half = 5 %}{% else %}{% assign half = 6 %}{% endif %}
         {%- for pair in row %}
           {%- assign key = pair | slice: 0 -%}{%- assign shifted = pair | slice: 1 -%}
-          <b data-key="{{ key }}" data-shifted="{{ shifted | escape }}">{% assign code = nil %}{% for mark in marks %}{% if mark == key %}{% assign code = codes[forloop.index0] %}{% endif %}{% endfor %}{% if code %}<svg viewBox="0 0 24 24"><use href="#mark-{{ code }}"/></svg>{% else %}{{ key }}{% endif %}</b>
+          <b data-key="{{ key }}" data-shifted="{{ shifted | escape }}">{% assign code = nil %}{% for mark in marks %}{% if mark == key %}{% assign code = codes[forloop.index0] %}{% endif %}{% endfor %}{% if code %}<svg viewBox="0 0 30 30"><use href="#mark-{{ code }}"/></svg>{% else %}{{ key }}{% endif %}</b>
           {%- if forloop.index == half %}<u></u>{% endif -%}
         {%- endfor %}
         {%- if forloop.last %}<b data-do="delete"><svg viewBox="0 0 24 24"><path d="M9 6h11.5v12H9l-6-6zM12 9.5l5 5M17 9.5l-5 5"/></svg></b>{% endif %}

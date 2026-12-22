@@ -20,7 +20,7 @@
       - { src: /kbeasyreach/3-suggestions-en.jpg, alt: Word suggestions above the keys. }
       - { src: /kbeasyreach/4-guide-en.jpg, alt: The guide that opens the first time you use the app. }
     features:
-      - title: Moves to your thumb
+      - title: Swipe to reach
         text: Swipe the keys toward either thumb, and drag the bar beside them to set their width.
       - title: Splits around the fold
         text: On iPhone Duo's inner screen, pinch the keys apart so each thumb has its half.
@@ -47,7 +47,7 @@
       - { src: /kbeasyreach/3-suggestions-th.jpg, alt: คำแนะนำเหนือแป้นพิมพ์ }
       - { src: /kbeasyreach/4-guide-th.jpg, alt: คู่มือที่เปิดขึ้นเมื่อใช้แอปครั้งแรก }
     features:
-      - title: เลื่อนมาหานิ้วโป้ง
+      - title: เอื้อมถึงทุกปุ่ม
         text: ปัดแป้นเข้าหานิ้วโป้งข้างไหนก็ได้ และลากแถบข้างแป้นเพื่อปรับความกว้าง
       - title: แยกสองฝั่งรอยพับ
         text: บนจอด้านในของ iPhone Duo ถ่างสองนิ้วเพื่อแยกแป้นให้นิ้วโป้งแต่ละข้าง

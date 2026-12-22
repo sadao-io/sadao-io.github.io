@@ -21,7 +21,7 @@ function shift(on) {
   for (const letter of letters) {
     const text = on ? letter.dataset.shifted : letter.dataset.key
     const mark = 'mark-' + text.codePointAt(0).toString(16)
-    if (document.getElementById(mark)) letter.innerHTML = `<svg viewBox="0 0 24 24"><use href="#${mark}"/></svg>`
+    if (document.getElementById(mark)) letter.innerHTML = `<svg viewBox="0 0 30 30"><use href="#${mark}"/></svg>`
     else letter.textContent = text
   }
 }

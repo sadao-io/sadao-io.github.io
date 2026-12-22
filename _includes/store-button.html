@@ -1,0 +1,5 @@
+{%- if include.product.app_store -%}
+<a class="button" href="{{ include.product.app_store }}"{% if include.short %} aria-label="{{ include.product.name }}, {{ include.t.store }}"{% endif %}>{% if include.short %}App Store{% else %}{{ include.t.store }}{% endif %}</a>
+{%- else -%}
+<span class="button button-off">{% if include.short %}{{ include.t.soon_short }}{% else %}{{ include.t.soon }}{% endif %}</span>
+{%- endif -%}

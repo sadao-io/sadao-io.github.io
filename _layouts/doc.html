@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- assign t = site.data.text[page.lang] -%}
+{%- assign product = nil -%}{%- if page.product -%}{%- assign product = site.data.products | where: 'id', page.product | first -%}{%- endif -%}
+<div class="wrap doc">
+  {%- if product %}
+  <div class="doc-head">
+    <a href="../">{% include app-icon.html product=product %}</a>
+    <div>
+      <p><a href="../">{{ product.name }}</a></p>
+      <h1>{{ t[page.kind] }}</h1>
+    </div>
+  </div>
+  {%- else %}
+  <h1>{{ page.title }}</h1>
+  {%- endif %}
+  {%- if page.effective %}
+  <p class="effective">{{ t.updated }} {{ page.effective }}</p>
+  {%- endif %}
+{{ content }}
+  {%- if product %}
+  <nav class="more">
+    <a href="../">{{ t.about }}</a>
+    {%- if page.kind == 'support' %}<a href="../privacy/">{{ t.privacy }}</a>{% else %}<a href="../support/">{{ t.support }}</a>{% endif %}
+  </nav>
+  {%- endif %}
+</div>

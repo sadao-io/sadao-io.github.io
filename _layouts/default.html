@@ -1,0 +1,66 @@
+{%- assign t = site.data.text[page.lang] -%}
+{%- assign path = page.url | remove: 'index.html' -%}
+{%- if page.lang == 'th' -%}
+  {%- assign prefix = '/th' -%}{%- assign en_path = path | remove_first: '/th' -%}
+{%- else -%}
+  {%- assign prefix = '' -%}{%- assign en_path = path -%}
+{%- endif -%}
+{%- assign th_path = '/th' | append: en_path -%}
+{%- if page.lang == 'th' -%}{%- assign other_path = en_path -%}{%- assign other_lang = 'en' -%}{%- else -%}{%- assign other_path = th_path -%}{%- assign other_lang = 'th' -%}{%- endif -%}
+{%- assign product = nil -%}{%- if page.product -%}{%- assign product = site.data.products | where: 'id', page.product | first -%}{%- endif -%}
+{%- assign words = product[page.lang] -%}
+{%- assign kind = '' -%}{%- if page.kind -%}{%- assign kind = t[page.kind] -%}{%- endif -%}
+{%- capture title -%}
+{%- if page.title -%}{{ page.title }} | Sadao{%- elsif product and page.kind -%}{{ product.name }} {{ kind | downcase }} | Sadao{%- elsif product -%}{{ product.name }}, {{ words.tagline }}{%- else -%}{{ t.home_title }}{%- endif -%}
+{%- endcapture -%}
+{%- assign description = page.description | default: words.summary | default: t.description -%}
+{%- assign picture = words.art | default: '/assets/share.png' -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:image" content="{{ picture | absolute_url }}">
+  <meta property="og:url" content="{{ path | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {%- unless page.single_language %}
+  <link rel="canonical" href="{{ path | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ en_path | absolute_url }}">
+  <link rel="alternate" hreflang="th" href="{{ th_path | absolute_url }}">
+  {%- endunless %}
+  <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ '/assets/icon-180.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body class="page-{{ page.layout }}">
+  <a class="skip" href="#content">{{ t.skip }}</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="{{ prefix | append: '/' | relative_url }}" aria-label="{{ t.home }}">Sadao</a>
+      <nav>
+        <a href="{{ prefix | append: '/privacy/' | relative_url }}">{{ t.policies }}</a>
+        <a href="mailto:{{ site.email }}">{{ t.contact }}</a>
+        {%- unless page.single_language %}
+        <a href="{{ other_path | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}">{{ t.other }}</a>
+        {%- endunless %}
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+{{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© {{ site.time | date: '%Y' }} {{ site.author }}</p>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+  </footer>
+</body>
+</html>

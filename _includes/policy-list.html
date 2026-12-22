@@ -1,0 +1,7 @@
+{%- if page.lang == 'th' -%}{%- assign prefix = '/th' -%}{%- else -%}{%- assign prefix = '' -%}{%- endif -%}
+{%- assign t = site.data.text[page.lang] -%}
+<ul class="policy-list">
+{%- for product in site.data.products %}
+  <li>{% include app-icon.html product=product %}<strong>{{ product.name }}</strong><a href="{{ prefix | append: "/" | append: product.id | append: "/privacy/" | relative_url }}">{{ t.privacy }}</a></li>
+{%- endfor %}
+</ul>

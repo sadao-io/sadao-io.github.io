@@ -1,0 +1,19 @@
+---
+layout: default
+---
+{%- assign t = site.data.text[page.lang] -%}
+{%- if page.lang == 'th' -%}{%- assign prefix = '/th' -%}{%- else -%}{%- assign prefix = '' -%}{%- endif -%}
+<div class="wrap">
+  <h1 class="intro">{{ t.intro }}</h1>
+  <ul class="apps">
+  {%- for product in site.data.products %}
+    <li>
+      <a class="app" href="{{ prefix | append: '/' | append: product.id | append: '/' | relative_url }}">
+        {% include app-icon.html product=product %}
+        <span><strong>{{ product.name }}</strong><small>{{ product[page.lang].tagline }}</small></span>
+      </a>
+      {% include store-button.html product=product t=t short=true %}
+    </li>
+  {%- endfor %}
+  </ul>
+</div>

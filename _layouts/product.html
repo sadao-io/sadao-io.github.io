@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{%- assign t = site.data.text[page.lang] -%}
+{%- assign product = site.data.products | where: 'id', page.product | first -%}
+{%- assign words = product[page.lang] -%}
+<div class="wrap product">
+  <div class="product-head">
+    {% include app-icon.html product=product %}
+    <div>
+      <h1>{{ product.name }}</h1>
+      <p>{{ words.tagline }}</p>
+    </div>
+    {% include store-button.html product=product t=t %}
+  </div>
+  <p class="lead">{{ words.summary }}</p>
+  {%- if product.demo %}
+  {% include {{ product.demo }} t=t %}
+  {%- endif %}
+  <div class="shots" tabindex="0" role="group" aria-label="{{ product.name }}">
+  {%- for shot in words.shots %}
+    <img src="{{ shot.src | relative_url }}" alt="{{ shot.alt }}">
+  {%- endfor %}
+  </div>
+  <dl class="features">
+  {%- for feature in words.features %}
+    <div><dt>{{ feature.title }}</dt><dd>{{ feature.text }}</dd></div>
+  {%- endfor %}
+  </dl>
+  {% include facts.html words=words %}
+  <p class="links">
+    <a href="support/">{{ t.support }}</a>
+    <a href="privacy/">{{ t.privacy }}</a>
+  </p>
+</div>

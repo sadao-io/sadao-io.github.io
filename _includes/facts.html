@@ -1,0 +1,5 @@
+<dl class="facts">
+{%- for fact in include.words.facts %}
+  <div><dt>{{ fact.name }}</dt><dd>{{ fact.value }}</dd></div>
+{%- endfor %}
+</dl>

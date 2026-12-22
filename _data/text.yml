@@ -1,0 +1,45 @@
+# The words the layouts use, in each language.
+en:
+  home_title: "Sadao: apps for iPhone"
+  intro: Apps
+  description: Apps by Sadao, with their support pages and privacy policies.
+  about: About the app
+  support: Support
+  privacy: Privacy policy
+  policies: Privacy
+  store: View on the App Store
+  layouts: Where the keys go
+  left: Left
+  full: Full
+  split: Split
+  right: Right
+  hint: Try it. Swipe the keys, or type.
+  soon: Coming soon to the App Store
+  soon_short: Coming soon
+  contact: Contact
+  updated: In effect from
+  other: ภาษาไทย
+  home: Sadao home
+  skip: Skip to content
+th:
+  home_title: "Sadao: แอปสำหรับ iPhone"
+  intro: แอป
+  description: แอปโดย Sadao พร้อมหน้าช่วยเหลือและนโยบายความเป็นส่วนตัวของแต่ละแอป
+  about: เกี่ยวกับแอป
+  support: ความช่วยเหลือ
+  privacy: นโยบายความเป็นส่วนตัว
+  policies: ความเป็นส่วนตัว
+  store: ดูใน App Store
+  layouts: ตำแหน่งแป้น
+  left: ซ้าย
+  full: เต็ม
+  split: แยก
+  right: ขวา
+  hint: ลองปัดแป้น หรือพิมพ์ดูได้เลย
+  soon: เร็วๆ นี้ใน App Store
+  soon_short: เร็วๆ นี้
+  contact: ติดต่อ
+  updated: มีผลตั้งแต่วันที่
+  other: English
+  home: หน้าแรกของ Sadao
+  skip: ข้ามไปที่เนื้อหา

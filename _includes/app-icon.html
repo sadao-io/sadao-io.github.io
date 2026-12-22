@@ -1,0 +1,4 @@
+<picture class="app-icon">
+  {%- if include.product.icon_dark %}<source srcset="{{ include.product.icon_dark | relative_url }}" media="(prefers-color-scheme: dark)">{% endif %}
+  <img src="{{ include.product.icon | relative_url }}" width="320" height="320" alt="">
+</picture>

@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "sadao", "runtimeExecutable": "ruby", "runtimeArgs": ["-e", "load Gem.bin_path('jekyll','jekyll')", "serve", "--port", "4123"], "port": 4123 }
+  ]
+}

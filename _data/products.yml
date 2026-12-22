@@ -1,0 +1,61 @@
+# Every product on the site, in the order the home page shows them. README.md says how to add one.
+- id: kbeasyreach
+  name: KBEasyReach
+  app_store: https://apps.apple.com/app/kbeasyreach/id6829412581
+  icon: /kbeasyreach/icon.png
+  icon_dark: /kbeasyreach/icon-dark.png
+  demo: keyboard.html # In _includes. Shows the app working on its page.
+  en:
+    tagline: One-handed Thai keyboard
+    summary: A Thai Kedmanee keyboard that slides to your thumb. It works on every iPhone and is optimized for iPhone Duo.
+    facts:
+      - { name: Price, value: Free }
+      - { name: Works on, value: iPhone with iOS 26 or later }
+      - { name: Your words, value: Stay on your iPhone }
+    art: /kbeasyreach/art-en.jpg
+    art_alt: KBEasyReach on a folded iPhone Duo, with the keys moved to the right side of the screen.
+    shots:
+      - { src: /kbeasyreach/1-one-handed-en.jpg, alt: The keys moved to the right side of iPhone Duo's outer screen. }
+      - { src: /kbeasyreach/2-big-letters-en.jpg, alt: Thai letters at their largest size on the keys. }
+      - { src: /kbeasyreach/3-suggestions-en.jpg, alt: Word suggestions above the keys. }
+      - { src: /kbeasyreach/4-guide-en.jpg, alt: The guide that opens the first time you use the app. }
+    features:
+      - title: Moves to your thumb
+        text: Swipe the keys toward either thumb, and drag the bar beside them to set their width.
+      - title: Splits around the fold
+        text: On iPhone Duo's inner screen, pinch the keys apart so each thumb has its half.
+      - title: Letters as big as you like
+        text: Choose the size, the weight, and a classic or modern style.
+      - title: Finishes your words
+        text: Suggestions learn the words you use, and offer your Text Replacements and contacts' names.
+      - title: Types what you say
+        text: On iPhone Duo, tap the mic key and speak Thai. Apple's speech recognition does it on your iPhone.
+      - title: Stays on your iPhone
+        text: Nothing you type or say leaves it. No account, no ads, no tracking.
+  th:
+    tagline: แป้นพิมพ์ไทยสำหรับมือเดียว
+    summary: แป้นพิมพ์ไทยแบบเกษมณีที่เลื่อนมาหานิ้วโป้งของคุณ ใช้ได้กับ iPhone ทุกรุ่น และปรับให้เหมาะกับ iPhone Duo
+    facts:
+      - { name: ราคา, value: ฟรี }
+      - { name: ใช้ได้กับ, value: iPhone ที่ใช้ iOS 26 ขึ้นไป }
+      - { name: สิ่งที่คุณพิมพ์, value: อยู่แค่ใน iPhone ของคุณ }
+    art: /kbeasyreach/art-th.jpg
+    art_alt: KBEasyReach บน iPhone Duo ที่พับอยู่ โดยแป้นเลื่อนมาอยู่ทางขวาของจอ
+    shots:
+      - { src: /kbeasyreach/1-one-handed-th.jpg, alt: แป้นเลื่อนมาอยู่ทางขวาของจอด้านนอก iPhone Duo }
+      - { src: /kbeasyreach/2-big-letters-th.jpg, alt: ตัวอักษรไทยขนาดใหญ่ที่สุดบนแป้น }
+      - { src: /kbeasyreach/3-suggestions-th.jpg, alt: คำแนะนำเหนือแป้นพิมพ์ }
+      - { src: /kbeasyreach/4-guide-th.jpg, alt: คู่มือที่เปิดขึ้นเมื่อใช้แอปครั้งแรก }
+    features:
+      - title: เลื่อนมาหานิ้วโป้ง
+        text: ปัดแป้นเข้าหานิ้วโป้งข้างไหนก็ได้ และลากแถบข้างแป้นเพื่อปรับความกว้าง
+      - title: แยกสองฝั่งรอยพับ
+        text: บนจอด้านในของ iPhone Duo ถ่างสองนิ้วเพื่อแยกแป้นให้นิ้วโป้งแต่ละข้าง
+      - title: ตัวอักษรใหญ่ได้ตามใจ
+        text: เลือกขนาด ความหนา และแบบคลาสสิกหรือโมเดิร์นได้
+      - title: ช่วยพิมพ์คำให้จบ
+        text: คำแนะนำเรียนรู้คำที่คุณใช้ และแนะนำการแทนที่ข้อความกับชื่อผู้ติดต่อของคุณ
+      - title: พูดแล้วเป็นข้อความ
+        text: บน iPhone Duo แตะปุ่มไมค์แล้วพูดภาษาไทย การรู้จำเสียงของ Apple ทำงานบน iPhone ของคุณ
+      - title: อยู่แค่ใน iPhone ของคุณ
+        text: สิ่งที่คุณพิมพ์หรือพูดไม่ออกไปไหน ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม

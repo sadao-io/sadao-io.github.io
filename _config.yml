@@ -1,0 +1,12 @@
+title: Sadao
+description: Apps by Sadao, with their support pages and privacy policies.
+author: Sadao
+email: support@sadao.io
+url: https://sadao.io
+lang: en
+exclude: [looks, README.md, CLAUDE.local.md, tools, .claude]
+defaults:
+  - scope: { path: "" }
+    values: { layout: doc, lang: en }
+  - scope: { path: "th" }
+    values: { lang: th }

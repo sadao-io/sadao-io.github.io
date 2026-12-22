@@ -1,0 +1,210 @@
+/* Black, white and grey. The one colour is KBEasyReach's trail of light, behind keys that have moved and under
+   the app being pointed at. */
+:root {
+  color-scheme: light dark;
+  --page: #ffffff;
+  --text: #111113;
+  --quiet: #66666c;
+  --line: #e4e4e8;
+  --board: #e6e6ea;
+  --key: #ffffff;
+  --key-edge: #c2c2c8;
+  --down: #cfcfd5;
+  --violet: #6a45ff;
+  --blue: #2f7bff;
+  --cyan: #43c6ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #000000;
+    --text: #f4f4f6;
+    --quiet: #9b9ba2;
+    --line: #2a2a2e;
+    --board: #1b1b1e;
+    --key: #47474c;
+    --key-edge: #0c0c0e;
+    --down: #6d6d73;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+/* Thai needs room above and below each line for its vowels and tone marks. */
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Sukhumvit Set", Thonburi, "Noto Sans Thai", "Leelawadee UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--page);
+  overflow-wrap: break-word;
+}
+
+.wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+a { color: inherit; text-decoration-color: var(--quiet); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a:hover { text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+
+h1, h2, h3 { line-height: 1.25; letter-spacing: -0.02em; }
+:lang(th) h1, :lang(th) h2, :lang(th) h3 { line-height: 1.45; letter-spacing: 0; }
+
+.skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; z-index: 1; padding: 12px 20px; background: var(--text); color: var(--page); }
+
+/* The bar on every page */
+.bar { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.bar nav { display: flex; gap: 24px; }
+.bar nav a { padding: 8px 0; color: var(--quiet); font-size: 0.9375rem; text-decoration: none; white-space: nowrap; }
+.bar nav a:hover { color: var(--text); }
+.brand { padding: 8px 0; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.03em; text-decoration: none; }
+
+/* An app's icon, rounded like on the Home Screen */
+.app-icon { display: block; flex: none; width: 64px; }
+.app-icon img { display: block; width: 100%; height: auto; border-radius: 22.5%; }
+
+.button { flex: none; padding: 9px 18px; border-radius: 999px; background: var(--text); color: var(--page); font-size: 0.9375rem; font-weight: 600; text-decoration: none; }
+a.button:hover { opacity: 0.8; }
+.button-off { background: none; color: var(--quiet); box-shadow: inset 0 0 0 1px var(--line); }
+
+/* The home page: a row for each app */
+.intro { margin: 20px 0 0; font-size: 1rem; font-weight: 400; letter-spacing: 0; color: var(--quiet); }
+.apps { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.apps li { position: relative; display: flex; align-items: center; gap: 16px; border-bottom: 1px solid var(--line); }
+.app { flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px; padding: 12px 0; text-decoration: none; }
+.app .app-icon { position: relative; width: 52px; }
+.app strong, .app small { display: block; }
+.app strong { font-size: 1.125rem; font-weight: 650; letter-spacing: -0.015em; line-height: 1.35; }
+.app small { color: var(--quiet); font-size: 0.9375rem; line-height: 1.5; }
+.apps .button { padding: 5px 14px; background: var(--board); color: var(--text); font-size: 0.875rem; }
+.apps .button-off { background: none; padding-right: 0; box-shadow: none; font-weight: 400; color: var(--quiet); }
+/* The row under the pointer is underlined with KBEasyReach's trail. */
+.apps li::after { content: ""; position: absolute; inset: auto 0 -1px; height: 2px; background: linear-gradient(90deg, var(--violet), var(--blue) 50%, var(--cyan)); transform: scaleX(0); transform-origin: 0 50%; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.apps li:hover::after, .apps li:focus-within::after { transform: scaleX(1); }
+
+/* An app's own page */
+.product { padding-top: 20px; }
+.product-head { display: flex; align-items: center; gap: 16px; }
+.product-head > div { flex: 1; min-width: 0; }
+.product-head h1 { margin: 0; font-size: 1.75rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; }
+.product-head p { margin: 2px 0 0; color: var(--quiet); }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; margin: 24px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.facts dt { color: var(--quiet); font-size: 0.875rem; }
+.facts dd { margin: 0; font-weight: 600; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 20px 0 0; }
+
+/* KBEasyReach's keyboard */
+.typed, .board { font-family: Thonburi, "Leelawadee UI", "Noto Sans Thai Looped", "Noto Sans Thai", sans-serif; }
+.demo { margin-top: 24px; --ease: 0.42s cubic-bezier(0.3, 1.15, 0.4, 1); }
+.demo-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 40px; margin-bottom: 12px; }
+.typed { display: flex; justify-content: flex-end; min-width: 0; margin: 0; overflow: hidden; font-size: 1.375rem; line-height: 1.8; white-space: pre; }
+.typed::after { content: ""; flex: none; align-self: center; width: 2px; height: 1.3em; margin-left: 2px; background: var(--blue); }
+.layouts { display: flex; flex: none; padding: 3px; border-radius: 10px; background: var(--board); }
+.layouts[hidden] { display: none; }
+.layouts button { padding: 4px 14px; border: 0; border-radius: 7px; background: none; color: var(--text); font: inherit; font-size: 0.875rem; cursor: pointer; }
+.layouts [aria-pressed="true"] { background: var(--key); box-shadow: 0 1px 2px rgb(0 0 0 / 0.16); font-weight: 600; }
+
+.board { --from: 0%; --to: 0%; --gap: 0%; position: relative; height: 248px; overflow: hidden; border-radius: 22px; background: var(--board); cursor: default; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+[data-layout="right"] .board { --from: 38%; }
+[data-layout="left"] .board { --to: 38%; }
+[data-layout="split"] .board { --gap: 26%; }
+.keys { position: absolute; inset: 10px 7px; left: calc(7px + var(--from)); right: calc(7px + var(--to)); display: flex; flex-direction: column; gap: 8px; transition: left var(--ease), right var(--ease), transform var(--ease); }
+.row { display: flex; flex: 1 1 0; min-height: 0; }
+.row b { position: relative; flex: 1 1 0; min-width: 0; margin: 0 3px; display: flex; align-items: center; justify-content: center; border-radius: 8px; background: var(--key); box-shadow: 0 1px 0 var(--key-edge); font-size: 1.1875rem; font-weight: 400; line-height: 1; white-space: pre; }
+.row b::before { content: ""; position: absolute; inset: -5px -3px; }
+.row b.down, .shifted [data-do="shift"] { background: var(--down); }
+.row b:not(.still) { cursor: pointer; }
+.row u { flex: 0 0 var(--gap); transition: flex-basis var(--ease); }
+.row .two { flex-grow: 1.6; font-size: 0.9375rem; }
+.row .space { flex-grow: 6; transition: flex-grow var(--ease), margin var(--ease), opacity var(--ease); }
+.row .space.second { flex-grow: 0; margin: 0; opacity: 0; }
+[data-layout="split"] .space { flex-grow: 3; }
+[data-layout="split"] .space.second { flex-grow: 4; margin: 0 3px; opacity: 1; }
+.glyph { width: 1.2em; vertical-align: -0.22em; }
+.row svg { width: 20px; }
+.row [data-key] svg { width: 23px; flex: none; }
+.row svg, .glyph { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+
+/* The three lines from the app's icon, on the side the keys came from */
+.trail { position: absolute; top: 50%; left: 0; width: 38%; padding: 0 14px 0 0; transform: translateY(-50%); display: grid; gap: 14px; justify-items: end; transition: opacity 0.2s; }
+.trail i { height: 7px; border-radius: 9px; background: linear-gradient(90deg, transparent, var(--violet) 30%, var(--blue) 66%, var(--cyan)); transform-origin: 100% 50%; transition: transform 0.5s 0.12s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.trail i:nth-child(1) { width: 62%; }
+.trail i:nth-child(2) { width: 86%; }
+.trail i:nth-child(3) { width: 42%; }
+[data-layout="left"] .trail { left: 62%; transform: translateY(-50%) scaleX(-1); }
+[data-layout="full"] .trail, [data-layout="split"] .trail { opacity: 0; }
+[data-layout="full"] .trail i, [data-layout="split"] .trail i { transform: scaleX(0); }
+.hint { margin: 10px 0 0; color: var(--quiet); font-size: 0.9375rem; }
+
+.lead { max-width: 40em; margin: 20px 0 0; font-size: 1.125rem; }
+.shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; margin: 24px 0 0; }
+.features dt { font-weight: 600; }
+.features dd { margin: 2px 0 0; color: var(--quiet); }
+
+/* Support and policies */
+.doc { padding-top: 20px; }
+.doc > h1 { margin: 0 0 8px; font-size: 1.75rem; }
+.doc-head { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.doc-head p { margin: 0; color: var(--quiet); }
+.doc-head p a { text-decoration: none; }
+.doc-head h1 { margin: 0; font-size: 1.75rem; letter-spacing: -0.03em; }
+.effective { margin: 0 0 20px; color: var(--quiet); }
+.doc h2 { margin: 32px 0 8px; font-size: 1.25rem; }
+.doc h3 { margin: 24px 0 4px; font-size: 1.0625rem; }
+.doc li + li { margin-top: 6px; }
+.doc ul, .doc ol { padding-left: 1.3em; }
+.doc dt { margin-top: 20px; font-weight: 600; }
+.doc dd { margin: 4px 0 0; }
+.doc .more { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 32px; }
+.doc .policy-list { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.doc .policy-list li { display: flex; align-items: center; gap: 12px; margin: 0; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.policy-list .app-icon { width: 40px; }
+.policy-list strong { flex: 1; font-weight: 600; }
+
+.site-footer { padding: 32px 0 24px; color: var(--quiet); font-size: 0.875rem; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; }
+.site-footer p { margin: 0; }
+
+@media (max-width: 720px) {
+  .shots { grid-template-columns: repeat(4, 210px); margin: 24px -20px 0; padding: 0 20px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 0 20px; }
+  .shots img { scroll-snap-align: start; }
+}
+
+@media (max-width: 560px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .bar nav { gap: 16px; }
+  .apps li, .app { gap: 11px; }
+  .app small { font-size: 0.875rem; }
+  .apps .button { padding: 5px 11px; }
+  .apps .button-off { padding-right: 0; }
+  .product-head { flex-wrap: wrap; }
+  .product-head .button { width: 100%; padding: 11px 18px; text-align: center; }
+  .demo-bar { flex-direction: column; align-items: stretch; gap: 8px; }
+  .typed { justify-content: flex-start; }
+  .layouts button { flex: 1; }
+  .layouts [data-to="split"] { display: none; } /* As in the app, upright iPhones don't split the keys. */
+  .board { height: 236px; margin: 0 -12px; border-radius: 18px; }
+  [data-layout="right"] .board { --from: 22%; }
+  [data-layout="left"] .board { --to: 22%; }
+  .trail { width: 22%; gap: 12px; padding-right: 6px; }
+  .trail i { height: 6px; }
+  [data-layout="left"] .trail { left: 78%; }
+  .keys { inset: 10px 4px; left: calc(4px + var(--from)); right: calc(4px + var(--to)); gap: 8px; }
+  .row b { margin: 0 2px; border-radius: 5px; font-size: 1.125rem; }
+  .row .two { font-size: 0.8125rem; }
+  .row svg { width: 17px; }
+  .row [data-key] svg { width: 23px; }
+  [data-layout="split"] .space.second { margin: 0 2px; }
+  .facts, .features { grid-template-columns: 1fr; gap: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}

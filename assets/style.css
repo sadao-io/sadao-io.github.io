@@ -1,10 +1,11 @@
-/* Black, white and grey. The one colour is KBEasyReach's trail of light, behind keys that have moved and under
-   the app being pointed at. */
+/* Black, white and grey, with the name in midnight blue. The one bright colour is KBEasyReach's trail of light, behind
+   keys that have moved and under the app being pointed at. */
 :root {
   color-scheme: light dark;
   --page: #ffffff;
   --text: #111113;
   --quiet: #66666c;
+  --name: #162a52;
   --line: #e4e4e8;
   --board: #e6e6ea;
   --key: #ffffff;
@@ -20,6 +21,7 @@
     --page: #000000;
     --text: #f4f4f6;
     --quiet: #9b9ba2;
+    --name: #f4f4f6;
     --line: #2a2a2e;
     --board: #1b1b1e;
     --key: #47474c;
@@ -62,7 +64,8 @@ h1, h2, h3 { line-height: 1.25; letter-spacing: -0.02em; }
 .bar nav { display: flex; gap: 24px; }
 .bar nav a { padding: 8px 0; color: var(--quiet); font-size: 0.9375rem; text-decoration: none; white-space: nowrap; }
 .bar nav a:hover { color: var(--text); }
-.brand { padding: 8px 0; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.03em; text-decoration: none; }
+.brand { padding: 8px 0; color: var(--name); }
+.wordmark { display: block; }
 
 /* An app's icon, rounded like on the Home Screen */
 .app-icon { display: block; flex: none; width: 64px; }

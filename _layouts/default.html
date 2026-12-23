@@ -43,7 +43,7 @@
   <a class="skip" href="#content">{{ t.skip }}</a>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="{{ prefix | append: '/' | relative_url }}" aria-label="{{ t.home }}">Sadao</a>
+      <a class="brand" href="{{ prefix | append: '/' | relative_url }}" aria-label="{{ t.home }}">{% include wordmark.html %}</a>
       <nav>
         <a href="{{ prefix | append: '/privacy/' | relative_url }}">{{ t.policies }}</a>
         <a href="mailto:{{ site.email }}">{{ t.contact }}</a>

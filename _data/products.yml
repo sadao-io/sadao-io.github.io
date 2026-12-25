@@ -17,8 +17,8 @@
     shots:
       - { src: /kbeasyreach/1-one-handed-en.jpg, alt: The keys moved to the right side of iPhone Duo's outer screen. }
       - { src: /kbeasyreach/2-big-letters-en.jpg, alt: Thai letters at their largest size on the keys. }
-      - { src: /kbeasyreach/3-suggestions-en.jpg, alt: Word suggestions above the keys. }
-      - { src: /kbeasyreach/4-guide-en.jpg, alt: The guide that opens the first time you use the app. }
+      - { src: /kbeasyreach/3-swipe-typing-en.jpg, alt: A finger's path across the letters typing a whole word. }
+      - { src: /kbeasyreach/4-translate-en.jpg, alt: Translate in the middle of the bar above the keys. }
     features:
       - title: Swipe to reach
         text: Swipe the keys toward either thumb, and drag the bar beside them to set their width.
@@ -28,6 +28,10 @@
         text: Choose the size, the weight, and a classic or modern style.
       - title: Finishes your words
         text: Suggestions learn the words you use, and offer your Text Replacements and contacts' names.
+      - title: Swipe to type
+        text: Slide across the letters for a whole word. Off until you turn it on.
+      - title: Translate as you type
+        text: Pause after a space and tap Translate, Thai to English or back, on your iPhone. Off until you turn it on.
       - title: Types what you say
         text: On iPhone Duo, tap the mic key and speak Thai. Apple's speech recognition does it on your iPhone.
       - title: Stays on your iPhone
@@ -44,8 +48,8 @@
     shots:
       - { src: /kbeasyreach/1-one-handed-th.jpg, alt: แป้นเลื่อนมาอยู่ทางขวาของจอด้านนอก iPhone Duo }
       - { src: /kbeasyreach/2-big-letters-th.jpg, alt: ตัวอักษรไทยขนาดใหญ่ที่สุดบนแป้น }
-      - { src: /kbeasyreach/3-suggestions-th.jpg, alt: คำแนะนำเหนือแป้นพิมพ์ }
-      - { src: /kbeasyreach/4-guide-th.jpg, alt: คู่มือที่เปิดขึ้นเมื่อใช้แอปครั้งแรก }
+      - { src: /kbeasyreach/3-swipe-typing-th.jpg, alt: เส้นทางนิ้วที่ลากผ่านตัวอักษรเพื่อพิมพ์ทั้งคำ }
+      - { src: /kbeasyreach/4-translate-th.jpg, alt: ปุ่มแปลตรงกลางแถบเหนือแป้นพิมพ์ }
     features:
       - title: เอื้อมถึงทุกปุ่ม
         text: ปัดแป้นเข้าหานิ้วโป้งข้างไหนก็ได้ และลากแถบข้างแป้นเพื่อปรับความกว้าง
@@ -55,6 +59,10 @@
         text: เลือกขนาด ความหนา และแบบคลาสสิกหรือโมเดิร์นได้
       - title: ช่วยพิมพ์คำให้จบ
         text: คำแนะนำเรียนรู้คำที่คุณใช้ และแนะนำการแทนที่ข้อความกับชื่อผู้ติดต่อของคุณ
+      - title: ปัดพิมพ์
+        text: ลากนิ้วผ่านตัวอักษร ได้ทั้งคำ ปิดไว้จนกว่าคุณจะเปิด
+      - title: แปลระหว่างพิมพ์
+        text: เว้นวรรคแล้วหยุดสักครู่ แตะ “แปล” เพื่อแปลไทยกับอังกฤษบน iPhone ของคุณ ปิดไว้จนกว่าคุณจะเปิด
       - title: พูดแล้วเป็นข้อความ
         text: บน iPhone Duo แตะปุ่มไมค์แล้วพูดภาษาไทย การรู้จำเสียงของ Apple ทำงานบน iPhone ของคุณ
       - title: อยู่แค่ใน iPhone ของคุณ

@@ -6,8 +6,8 @@
   icon_dark: /kbeasyreach/icon-dark.png
   demo: keyboard.html # In _includes. Shows the app working on its page.
   en:
-    tagline: One-handed Thai keyboard
-    summary: A Thai Kedmanee keyboard that slides to your thumb. It works on every iPhone and is optimized for iPhone Duo.
+    tagline: Thumb keyboard, English & Thai
+    summary: A keyboard that slides to your thumb, in Thai and, from version 1.4.0, English. It works on every iPhone and is optimized for iPhone Duo.
     facts:
       - { name: Price, value: Free }
       - { name: Works on, value: iPhone with iOS 26 or later }
@@ -24,6 +24,8 @@
         text: Swipe the keys toward either thumb, and drag the bar beside them to set their width.
       - title: Splits around the fold
         text: On iPhone Duo's inner screen, pinch the keys apart so each thumb has its half.
+      - title: Thai and English
+        text: From version 1.4.0, there's an English keyboard too. Both share one set of settings.
       - title: Letters as big as you like
         text: Choose the size, the weight, and a classic or modern style.
       - title: Finishes your words
@@ -33,12 +35,12 @@
       - title: Translate as you type
         text: Pause after a space and tap Translate, Thai to English or back, on your iPhone. Off until you turn it on.
       - title: Types what you say
-        text: On iPhone Duo, tap the mic key and speak Thai. Apple's speech recognition does it on your iPhone.
+        text: On iPhone Duo, tap the mic key and speak Thai, or English from version 1.4.0. Apple's speech recognition does it on your iPhone.
       - title: Stays on your iPhone
         text: Nothing you type or say leaves it. No account, no ads, no tracking.
   th:
-    tagline: แป้นพิมพ์ไทยสำหรับมือเดียว
-    summary: แป้นพิมพ์ไทยแบบเกษมณีที่เลื่อนมาหานิ้วโป้งของคุณ ใช้ได้กับ iPhone ทุกรุ่น และปรับให้เหมาะกับ iPhone Duo
+    tagline: แป้นไทยและอังกฤษ มือเดียว
+    summary: แป้นพิมพ์ที่เลื่อนมาหานิ้วโป้งของคุณ มีแป้นไทย และแป้นอังกฤษตั้งแต่เวอร์ชัน 1.4.0 ใช้ได้กับ iPhone ทุกรุ่น และปรับให้เหมาะกับ iPhone Duo
     facts:
       - { name: ราคา, value: ฟรี }
       - { name: ใช้ได้กับ, value: iPhone ที่ใช้ iOS 26 ขึ้นไป }
@@ -55,6 +57,8 @@
         text: ปัดแป้นเข้าหานิ้วโป้งข้างไหนก็ได้ และลากแถบข้างแป้นเพื่อปรับความกว้าง
       - title: แยกสองฝั่งรอยพับ
         text: บนจอด้านในของ iPhone Duo ถ่างสองนิ้วเพื่อแยกแป้นให้นิ้วโป้งแต่ละข้าง
+      - title: ไทยและอังกฤษ
+        text: ตั้งแต่เวอร์ชัน 1.4.0 มีแป้นอังกฤษด้วย ทั้งสองแป้นใช้การตั้งค่าชุดเดียวกัน
       - title: ตัวอักษรใหญ่ได้ตามใจ
         text: เลือกขนาด ความหนา และแบบคลาสสิกหรือโมเดิร์นได้
       - title: ช่วยพิมพ์คำให้จบ
@@ -64,6 +68,6 @@
       - title: แปลระหว่างพิมพ์
         text: เว้นวรรคแล้วหยุดสักครู่ แตะ “แปล” เพื่อแปลไทยกับอังกฤษบน iPhone ของคุณ ปิดไว้จนกว่าคุณจะเปิด
       - title: พูดแล้วเป็นข้อความ
-        text: บน iPhone Duo แตะปุ่มไมค์แล้วพูดภาษาไทย การรู้จำเสียงของ Apple ทำงานบน iPhone ของคุณ
+        text: บน iPhone Duo แตะปุ่มไมค์แล้วพูดภาษาไทย หรืออังกฤษตั้งแต่เวอร์ชัน 1.4.0 การรู้จำเสียงของ Apple ทำงานบน iPhone ของคุณ
       - title: อยู่แค่ใน iPhone ของคุณ
         text: สิ่งที่คุณพิมพ์หรือพูดไม่ออกไปไหน ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม

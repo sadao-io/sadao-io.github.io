@@ -13,7 +13,7 @@ en:
   full: Full
   split: Split
   right: Right
-  hint: Try it. Swipe the keys, or type.
+  hint: Try it. Swipe the keys, type, or tap the globe for Thai.
   soon: Coming soon to the App Store
   soon_short: Coming soon
   contact: Contact
@@ -35,7 +35,7 @@ th:
   full: เต็ม
   split: แยก
   right: ขวา
-  hint: ลองปัดแป้น หรือพิมพ์ดูได้เลย
+  hint: ลองปัดแป้น พิมพ์ หรือแตะลูกโลกเพื่อใช้แป้นอังกฤษ
   soon: เร็วๆ นี้ใน App Store
   soon_short: เร็วๆ นี้
   contact: ติดต่อ

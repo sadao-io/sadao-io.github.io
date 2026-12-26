@@ -1,9 +1,9 @@
-{%- comment -%} KBEasyReach's keys, which move and type as they do in the app: a swipe steps from left to full to right. {%- endcomment -%}
+{%- comment -%} KBEasyReach's keys, which move and type as they do in the app: a swipe steps from left to full to right, and the globe changes the language. {%- endcomment -%}
 {%- assign marks = "ุ,ู,ฺ,ิ,ี,ึ,ื,ั,ํ,่,้,๊,๋,็,์,ำ" | split: "," -%}{%- assign codes = "e38,e39,e3a,e34,e35,e36,e37,e31,e4d,e48,e49,e4a,e4b,e47,e4c,e33" | split: "," -%}
 {% include thai-marks.html %}
-<div class="demo" data-layout="right">
+<div class="demo" data-layout="right" data-language="{{ page.lang }}">
   <div class="demo-bar">
-    <p class="typed" lang="th"><span>ไปกินข้าวกันไหม</span></p>
+    <p class="typed"><span>{% if page.lang == "th" %}ไปกินข้าวกันไหม{% else %}Want to grab dinner{% endif %}</span></p>
     <div class="layouts" role="group" aria-label="{{ include.t.layouts }}" hidden>
       <button type="button" data-to="left">{{ include.t.left }}</button>
       <button type="button" data-to="full">{{ include.t.full }}</button>
@@ -11,11 +11,11 @@
       <button type="button" data-to="right" aria-pressed="true">{{ include.t.right }}</button>
     </div>
   </div>
-  <div class="board" lang="th" aria-hidden="true">
+  <div class="board" aria-hidden="true">
     <div class="trail"><i></i><i></i><i></i></div>
     <div class="keys">
     {%- for row in site.data.kedmanee %}
-      <div class="row">
+      <div class="row" data-in="th">
         {%- if forloop.last %}<b data-do="shift"><svg viewBox="0 0 24 24"><path d="M12 4 4 12.5h4.2V19h7.6v-6.5H20z"/></svg></b>{% assign half = 5 %}{% else %}{% assign half = 6 %}{% endif %}
         {%- for pair in row %}
           {%- assign key = pair | slice: 0 -%}{%- assign shifted = pair | slice: 1 -%}
@@ -25,8 +25,15 @@
         {%- if forloop.last %}<b data-do="delete"><svg viewBox="0 0 24 24"><path d="M9 6h11.5v12H9l-6-6zM12 9.5l5 5M17 9.5l-5 5"/></svg></b>{% endif %}
       </div>
     {%- endfor %}
+    {%- for row in site.data.qwerty %}
+      <div class="row" data-in="en">
+        {%- if forloop.last %}<b class="side" data-do="shift"><svg viewBox="0 0 24 24"><path d="M12 4 4 12.5h4.2V19h7.6v-6.5H20z"/></svg></b>{% assign half = 4 %}{% else %}{% assign half = 5 %}{% endif %}
+        {%- for key in row %}<b data-key="{{ key }}" data-shifted="{{ key | upcase }}">{{ key }}</b>{% if forloop.index == half %}<u></u>{% endif %}{% endfor %}
+        {%- if forloop.last %}<b class="side" data-do="delete"><svg viewBox="0 0 24 24"><path d="M9 6h11.5v12H9l-6-6zM12 9.5l5 5M17 9.5l-5 5"/></svg></b>{% endif %}
+      </div>
+    {%- endfor %}
       <div class="row">
-        <b class="two still">123</b><b class="still">{% include globe.html %}</b>
+        <b class="two still">123</b><b data-do="globe">{% include globe.html %}</b>
         <b class="space" data-do="space"></b><u></u><b class="space second" data-do="space"></b>
         <b class="two still"><svg viewBox="0 0 24 24"><path d="M19.5 6v6.5h-15M8.5 8.5l-4 4 4 4"/></svg></b>
       </div>
@@ -34,4 +41,4 @@
   </div>
   <p class="hint" hidden>{{ include.t.hint }}</p>
 </div>
-<script src="{{ '/assets/keyboard.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/keyboard.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

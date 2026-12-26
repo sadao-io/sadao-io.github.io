@@ -12,13 +12,13 @@
       - { name: Price, value: Free }
       - { name: Works on, value: iPhone with iOS 26 or later }
       - { name: Your words, value: Stay on your iPhone }
-    art: /kbeasyreach/art-en.jpg
-    art_alt: KBEasyReach on a folded iPhone Duo, with the keys moved to the right side of the screen.
+    art: /kbeasyreach/share-en.jpg
+    art_alt: KBEasyReach's English keys moved to the right side of a folded iPhone Duo.
     shots:
-      - { src: /kbeasyreach/1-one-handed-en.jpg, alt: The keys moved to the right side of iPhone Duo's outer screen. }
-      - { src: /kbeasyreach/2-big-letters-en.jpg, alt: Thai letters at their largest size on the keys. }
-      - { src: /kbeasyreach/3-swipe-typing-en.jpg, alt: A finger's path across the letters typing a whole word. }
-      - { src: /kbeasyreach/4-translate-en.jpg, alt: Translate in the middle of the bar above the keys. }
+      - { src: /kbeasyreach/one-handed-en.jpg, alt: The English keys moved to the right side of iPhone Duo's outer screen. }
+      - { src: /kbeasyreach/languages-en.jpg, alt: Hello typed in English and Thai in one message. }
+      - { src: /kbeasyreach/big-letters-en.jpg, alt: The Your keys page with letters at their largest size. }
+      - { src: /kbeasyreach/translate-en.jpg, alt: Translate in the middle of the bar above the keys. }
     features:
       - title: Swipe to reach
         text: Swipe the keys toward either thumb, and drag the bar beside them to set their width.
@@ -45,13 +45,13 @@
       - { name: ราคา, value: ฟรี }
       - { name: ใช้ได้กับ, value: iPhone ที่ใช้ iOS 26 ขึ้นไป }
       - { name: สิ่งที่คุณพิมพ์, value: อยู่แค่ใน iPhone ของคุณ }
-    art: /kbeasyreach/art-th.jpg
-    art_alt: KBEasyReach บน iPhone Duo ที่พับอยู่ โดยแป้นเลื่อนมาอยู่ทางขวาของจอ
+    art: /kbeasyreach/share-th.jpg
+    art_alt: แป้นไทยของ KBEasyReach เลื่อนมาอยู่ทางขวาของ iPhone Duo ที่พับอยู่
     shots:
-      - { src: /kbeasyreach/1-one-handed-th.jpg, alt: แป้นเลื่อนมาอยู่ทางขวาของจอด้านนอก iPhone Duo }
-      - { src: /kbeasyreach/2-big-letters-th.jpg, alt: ตัวอักษรไทยขนาดใหญ่ที่สุดบนแป้น }
-      - { src: /kbeasyreach/3-swipe-typing-th.jpg, alt: เส้นทางนิ้วที่ลากผ่านตัวอักษรเพื่อพิมพ์ทั้งคำ }
-      - { src: /kbeasyreach/4-translate-th.jpg, alt: ปุ่มแปลตรงกลางแถบเหนือแป้นพิมพ์ }
+      - { src: /kbeasyreach/one-handed-th.jpg, alt: แป้นไทยเลื่อนมาอยู่ทางขวาของจอด้านนอก iPhone Duo }
+      - { src: /kbeasyreach/languages-th.jpg, alt: คำทักทายที่พิมพ์ทั้งไทยและอังกฤษในข้อความเดียว }
+      - { src: /kbeasyreach/big-letters-th.jpg, alt: หน้าแป้นของคุณ ที่ตั้งตัวอักษรไว้ใหญ่ที่สุด }
+      - { src: /kbeasyreach/translate-th.jpg, alt: ปุ่มแปลตรงกลางแถบเหนือแป้นพิมพ์ }
     features:
       - title: เอื้อมถึงทุกปุ่ม
         text: ปัดแป้นเข้าหานิ้วโป้งข้างไหนก็ได้ และลากแถบข้างแป้นเพื่อปรับความกว้าง

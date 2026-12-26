@@ -28,6 +28,11 @@ function shift(on) {
 
 function press(key) {
   if (key.dataset.do === 'shift') return shift(!shifted)
+  if (key.dataset.do === 'globe') {
+    shift(false)
+    demo.dataset.language = demo.dataset.language === 'th' ? 'en' : 'th'
+    return
+  }
   let text = [...typed.textContent]
   if (key.dataset.do === 'delete') text.pop()
   else text.push(key.dataset.do === 'space' ? ' ' : shifted ? key.dataset.shifted : key.dataset.key)

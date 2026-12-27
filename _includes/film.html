@@ -1,0 +1,11 @@
+{%- comment -%} An app's film. Nothing of it loads until it's tapped; then it plays in place, from this site. Without JavaScript, the link opens the file. {%- endcomment -%}
+<div class="film">
+  <a href="{{ include.film.src | relative_url }}" aria-label="{{ include.t.film }}, {{ include.film.length }}">
+    <img src="{{ include.film.cover | relative_url }}" width="1424" height="801" alt="">
+    <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z"/></svg>{{ include.t.film }} <span>{{ include.film.length }}</span></span>
+  </a>
+</div>
+{%- if include.film.youtube %}
+<p class="film-more" hidden><a href="{{ include.film.youtube }}">{{ include.t.film_youtube }}</a></p>
+{%- endif %}
+<script src="{{ '/assets/film.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

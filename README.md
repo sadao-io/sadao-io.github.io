@@ -12,6 +12,7 @@ English and in Thai (under `/th/`). It's built with Jekyll and made for GitHub P
    shows when a link is shared (`art`, 1920 px wide), and four screenshots (760 px wide).
 4. If the app can be shown working in a browser, its page can show that: put it in `_includes` and name the file as its `demo`. KBEasyReach's is
    `keyboard.html`, with `assets/keyboard.js`.
+5. If it has a film, add `film` with its file (H.264, 1600 px wide, under 20 MB), cover picture and length. It plays on the page.
 
 The home page is a list with one small row per app, in the order of `_data/products.yml`.
 

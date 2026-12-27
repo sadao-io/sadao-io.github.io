@@ -17,8 +17,8 @@ layout: default
   {%- if product.demo %}
   {% include {{ product.demo }} t=t %}
   {%- endif %}
-  {%- if product.video %}
-  <p class="links"><a href="{{ product.video }}">{{ t.video }}</a></p>
+  {%- if product.film %}
+  {% include film.html film=product.film t=t %}
   {%- endif %}
   <div class="shots" tabindex="0" role="group" aria-label="{{ product.name }}">
   {%- for shot in words.shots %}

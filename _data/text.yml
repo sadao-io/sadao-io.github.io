@@ -8,7 +8,8 @@ en:
   privacy: Privacy policy
   policies: Privacy
   store: View on the App Store
-  video: Watch the film
+  film: Watch the film
+  film_youtube: Watch on YouTube
   layouts: Where the keys go
   left: Left
   full: Full
@@ -31,7 +32,8 @@ th:
   privacy: นโยบายความเป็นส่วนตัว
   policies: ความเป็นส่วนตัว
   store: ดูใน App Store
-  video: ดูวิดีโอ
+  film: ดูวิดีโอ
+  film_youtube: ดูบน YouTube
   layouts: ตำแหน่งแป้น
   left: ซ้าย
   full: เต็ม

@@ -2,7 +2,7 @@
 - id: kbeasyreach
   name: KBEasyReach
   app_store: https://apps.apple.com/app/kbeasyreach/id6829412581
-  video: https://youtu.be/w2NJ7w1uya0 # Optional. Opens on YouTube; the page loads nothing from it.
+  film: { src: /kbeasyreach/film.mp4, cover: /kbeasyreach/film.jpg, length: "1:13", youtube: "https://youtu.be/w2NJ7w1uya0" } # Optional
   icon: /kbeasyreach/icon.png
   icon_dark: /kbeasyreach/icon-dark.png
   demo: keyboard.html # In _includes. Shows the app working on its page.

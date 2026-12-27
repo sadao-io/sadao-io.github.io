@@ -1,17 +1,15 @@
 ---
 product: kbeasyreach
 kind: support
-description: How to turn on and use KBEasyReach, a one-handed keyboard for iPhone in Thai, and in English from version 1.4.0, with answers to common questions.
+description: How to turn on and use KBEasyReach, a one-handed keyboard for iPhone in English and Thai, with answers to common questions.
 ---
 
-KBEasyReach is a keyboard that slides to your thumb: Thai Kedmanee and, from version 1.4.0, English too. It works on every
-iPhone with iOS 26 or later and is optimized for iPhone Duo.
+KBEasyReach is a keyboard that slides to your thumb, in English and Thai Kedmanee. It works on every iPhone with iOS 26 or later and is optimized for iPhone Duo.
 
 ## Turn it on
 
-1. Open KBEasyReach and follow the guide to Open Settings, then tap Keyboards and turn on ภาษาไทย, English (from version
-   1.4.0) or both. Or go to Settings ›
-   General › Keyboard › Keyboards › Add New Keyboard… › KBEasyReach.
+1. Open KBEasyReach and follow the guide to Open Settings, then tap Keyboards and turn on ภาษาไทย, English or
+   both. Or go to Settings › General › Keyboard › Keyboards › Add New Keyboard… › KBEasyReach.
 2. In any text field, touch and hold {% include globe.html %} and choose ภาษาไทย — KBEasyReach or English — KBEasyReach.
 
 Typing doesn't need Full Access. Only voice typing does. One Allow Full Access switch covers both keyboards.
@@ -20,7 +18,7 @@ To add the other keyboard later, open **Languages** in the app, tap Open Setting
 
 ## Use it
 
-From version 1.4.0, everything in Keyboard settings is on the app's home screen, and both keyboards share it.
+Every setting is on the app's home screen, and both keyboards share them.
 
 - **Swipe right or left** on the keys to move them toward one thumb, and back for full width.
 - **Drag the bar** beside the keys to make them wider or narrower.
@@ -28,16 +26,13 @@ From version 1.4.0, everything in Keyboard settings is on the app's home screen,
 - **Touch and hold a Thai letter** for its shifted twin, like ฏ from ก, or the space bar to move the cursor.
 - **Tap a suggestion** above the keys to finish a word. Suggestions include your contacts' names, and a Text Replacement's
   phrase when you type its shortcut.
-- **Tap the mic key**, on iPhone Duo, to type Thai by voice. From version 1.4.0, it listens in the language of the
-  keyboard you're using. The app's **Voice typing** page shows how to turn it on.
-- **Swipe typing**, from version 1.3.0: turn it on in Keyboard settings, then slide across the letters and lift for a whole
+- **Tap the mic key**, on iPhone Duo, to type by voice. It listens in the language of the keyboard you're using. The app's **Voice typing** page shows how to turn it on.
+- **Swipe typing**: turn it on in the app, then slide across the letters and lift for a whole
   word. With it on, move the keys by swiping along the word bar, or touch and hold the keys and drag.
-- **Translate**, from version 1.3.0: turn it on in Keyboard settings › Tools, or on the home screen from 1.4.0. Type, add a space and pause, and
+- **Translate**: turn it on in the app. Type, add a space and pause, and
   Translate shows above the keys. Tap it, then tap the translation to replace your text. Delete right after brings your
   text back. A slider on the same page sets how soon it shows.
-- **Keyboard settings**, in the app, sets the text size and weight, straight or curved rows, the key height, haptic feedback
-  and more, and shows each change on the keyboard. The Classic or Modern style of Thai letters is in Language.
-- **Your keys**, from version 1.4.0, sets the letters, key rows and position while a picture of your keys changes with them.
+- **Your keys**, in the app, sets the letters, key rows and position while a picture of your keys changes with them.
   Undo takes back a change. The style of Thai letters is in Languages › Thai.
 - **How to use**, in the app, shows the guide again.
 
@@ -59,11 +54,11 @@ Why does another keyboard sometimes appear?
 
 Do the keys click or vibrate?
 : They click when Settings › Sounds & Haptics › Keyboard Feedback has Sound on and your iPhone isn't in Silent Mode. For a
-  tap you can feel, turn on Haptic feedback in Keyboard settings, or Vibrate in When you tap a key from version 1.4.0; iOS plays it only for keyboards with Allow Full Access on.
+  tap you can feel, turn on Vibrate in When you tap a key, in the app. iOS plays it only for keyboards with Allow Full Access on.
 
 How do I type by voice?
-: On iPhone Duo, turn on Allow Full Access in Settings › General › Keyboard › Keyboards › ภาษาไทย — KBEasyReach. From
-  version 1.4.0, you can choose either keyboard, and it covers both. A mic key appears beside return.
+: On iPhone Duo, turn on Allow Full Access in Settings › General › Keyboard › Keyboards for either KBEasyReach
+  keyboard. It covers both. A mic key appears beside return.
 : The first tap opens KBEasyReach to turn on the microphone. Go back to your app and speak. After that, tap and speak right
   there, until the keyboard has been away for 5 minutes.
 : For 30 minutes or 1 hour, set Keep the mic ready on the app's Voice typing page. It uses more battery.
@@ -77,8 +72,8 @@ Why won't the keys split?
 : Splitting needs a screen at least 560 points wide, such as iPhone Duo's inner screen or an iPhone turned sideways.
 
 How do I start over?
-: In the app, Reset to Defaults restores the settings, and Forget Learned Words erases the words the keyboard has learned.
-  From version 1.4.0, Forget Learned Words is in Word suggestions and covers both keyboards.
+: In the app, Reset to Defaults restores the settings, and Forget Learned Words, in Word suggestions, erases the words
+  both keyboards have learned.
 
 ## Contact
 

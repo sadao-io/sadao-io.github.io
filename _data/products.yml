@@ -29,14 +29,14 @@
         text: A keyboard for each language. Both share one set of settings.
       - title: Letters as big as you like
         text: Choose the size, the weight, and a classic or modern style.
-      - title: Finishes your words
+      - title: Predictive Text
         text: Suggestions learn the words you use, and offer your Text Replacements and contacts' names.
-      - title: Swipe to type
+      - title: Slide to Type
         text: Slide across the letters for a whole word. Off until you turn it on.
       - title: Translate as you type
         text: Pause after a space and tap Translate, Thai to English or back, on your iPhone. Off until you turn it on.
-      - title: Types what you say
-        text: On iPhone Duo, tap the mic key and speak English or Thai. Apple's speech recognition does it on your iPhone.
+      - title: Dictation
+        text: On iPhone Duo, tap the microphone key and speak English or Thai, right on the keyboard. Apple's speech recognition does it on your iPhone.
       - title: Stays on your iPhone
         text: Nothing you type or say leaves it. No account, no ads, no tracking.
   th:
@@ -51,7 +51,7 @@
     shots:
       - { src: /kbeasyreach/one-handed-th.jpg, alt: แป้นไทยเลื่อนมาอยู่ทางขวาของจอด้านนอก iPhone Duo }
       - { src: /kbeasyreach/languages-th.jpg, alt: คำทักทายที่พิมพ์ทั้งไทยและอังกฤษในข้อความเดียว }
-      - { src: /kbeasyreach/big-letters-th.jpg, alt: หน้าแป้นของคุณ ที่ตั้งตัวอักษรไว้ใหญ่ที่สุด }
+      - { src: /kbeasyreach/big-letters-th.jpg, alt: หน้าแป้นพิมพ์ของคุณ ที่ตั้งตัวอักษรไว้ใหญ่ที่สุด }
       - { src: /kbeasyreach/translate-th.jpg, alt: ปุ่มแปลตรงกลางแถบเหนือแป้นพิมพ์ }
     features:
       - title: เอื้อมถึงทุกปุ่ม
@@ -62,13 +62,13 @@
         text: มีแป้นของแต่ละภาษา ทั้งสองแป้นใช้การตั้งค่าชุดเดียวกัน
       - title: ตัวอักษรใหญ่ได้ตามใจ
         text: เลือกขนาด ความหนา และแบบคลาสสิกหรือโมเดิร์นได้
-      - title: ช่วยพิมพ์คำให้จบ
+      - title: การคาดเดาข้อความ
         text: คำแนะนำเรียนรู้คำที่คุณใช้ และแนะนำการแทนที่ข้อความกับชื่อผู้ติดต่อของคุณ
-      - title: ปัดพิมพ์
+      - title: ลากนิ้วเพื่อป้อน
         text: ลากนิ้วผ่านตัวอักษร ได้ทั้งคำ ปิดไว้จนกว่าคุณจะเปิด
       - title: แปลระหว่างพิมพ์
         text: เว้นวรรคแล้วหยุดสักครู่ แตะ “แปล” เพื่อแปลไทยกับอังกฤษบน iPhone ของคุณ ปิดไว้จนกว่าคุณจะเปิด
-      - title: พูดแล้วเป็นข้อความ
-        text: บน iPhone Duo แตะปุ่มไมค์แล้วพูดภาษาไทยหรืออังกฤษ การรู้จำเสียงของ Apple ทำงานบน iPhone ของคุณ
+      - title: การป้อนตามคำบอก
+        text: บน iPhone Duo แตะปุ่มไมโครโฟนแล้วพูดภาษาไทยหรืออังกฤษได้บนแป้นพิมพ์เลย การรู้จำเสียงของ Apple ทำงานบน iPhone ของคุณ
       - title: อยู่แค่ใน iPhone ของคุณ
         text: สิ่งที่คุณพิมพ์หรือพูดไม่ออกไปไหน ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่มีการติดตาม

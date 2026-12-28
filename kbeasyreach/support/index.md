@@ -12,7 +12,7 @@ KBEasyReach is a keyboard that slides to your thumb, in English and Thai Kedmane
    both. Or go to Settings › General › Keyboard › Keyboards › Add New Keyboard… › KBEasyReach.
 2. In any text field, touch and hold {% include globe.html %} and choose ภาษาไทย — KBEasyReach or English — KBEasyReach.
 
-Typing doesn't need Full Access. Only voice typing does. One Allow Full Access switch covers both keyboards.
+Typing doesn't need Full Access. Only Dictation does. One Allow Full Access switch covers both keyboards.
 
 To add the other keyboard later, open **Languages** in the app, tap Open Settings, then Keyboards.
 
@@ -26,8 +26,9 @@ Every setting is on the app's home screen, and both keyboards share them.
 - **Touch and hold a Thai letter** for its shifted twin, like ฏ from ก, or the space bar to move the cursor.
 - **Tap a suggestion** above the keys to finish a word. Suggestions include your contacts' names, and a Text Replacement's
   phrase when you type its shortcut.
-- **Tap the mic key**, on iPhone Duo, to type by voice. It listens in the language of the keyboard you're using. The app's **Voice typing** page shows how to turn it on.
-- **Swipe typing**: turn it on in the app, then slide across the letters and lift for a whole
+- **Dictation**: on iPhone Duo, tap the microphone key and speak. It listens in the language of the keyboard you're using.
+  Turn it on in the app, under Dictation.
+- **Slide to Type**: turn it on in the app, then slide across the letters and lift for a whole
   word. With it on, move the keys by swiping along the word bar, or touch and hold the keys and drag.
 - **Translate**: turn it on in the app. Type, add a space and pause, and
   Translate shows above the keys. Tap it, then tap the translation to replace your text. Delete right after brings your
@@ -39,8 +40,8 @@ Every setting is on the app's home screen, and both keyboards share them.
 ## Questions
 
 Does it need the internet?
-: Only to download. Typing, voice typing and Translate work on your iPhone, and KBEasyReach never connects to the network.
-  iOS may download Apple's speech model for your keyboard's language for voice typing, and Thai and English for Translate, once each.
+: Only to download. Typing, Dictation and Translate work on your iPhone, and KBEasyReach never connects to the network.
+  iOS may download Apple's speech model for your keyboard's language for Dictation, and Thai and English for Translate, once each.
 
 Does it know the words Apple's keyboard has learned?
 : No. iOS keeps those to itself, so KBEasyReach learns from what you type with it, and keeps that on your iPhone. The Thai
@@ -54,25 +55,25 @@ Why does another keyboard sometimes appear?
 
 Do the keys click or vibrate?
 : They click when Settings › Sounds & Haptics › Keyboard Feedback has Sound on and your iPhone isn't in Silent Mode. For a
-  tap you can feel, turn on Vibrate in When you tap a key, in the app. iOS plays it only for keyboards with Allow Full Access on.
+  tap you can feel, turn on Haptic in Keyboard Feedback, in the app. iOS plays it only for keyboards with Allow Full Access on.
 
-How do I type by voice?
+How do I use Dictation?
 : On iPhone Duo, turn on Allow Full Access in Settings › General › Keyboard › Keyboards for either KBEasyReach
-  keyboard. It covers both. A mic key appears beside return.
-: The first tap opens KBEasyReach to turn on the microphone. Go back to your app and speak. After that, tap and speak right
-  there, until the keyboard has been away for 5 minutes.
-: For 30 minutes or 1 hour, set Keep the mic ready on the app's Voice typing page. It uses more battery.
+  keyboard. It covers both. Then turn on Dictation in the app, and allow the microphone and speech recognition. A microphone
+  key appears beside return.
+: Tap it and speak, right where you're typing. A sound wave moves with your voice. It stops 2 seconds after you stop talking,
+  or when you tap the key again. A short sound marks the microphone turning on and off, except in Silent Mode.
 : Other iPhones have iOS's own mic below the keyboard, which works with KBEasyReach too.
 
 Why can't I turn on Translate?
-: Your iPhone needs Thai and English first. Tap Download Thai and English on the page where you turn on Translate, and stay
+: Your iPhone needs Thai and English first. Tap Download Languages on the page where you turn on Translate, and stay
   online until it finishes. Wi-Fi recommended.
 
 Why won't the keys split?
 : Splitting needs a screen at least 560 points wide, such as iPhone Duo's inner screen or an iPhone turned sideways.
 
 How do I start over?
-: In the app, Reset to Defaults restores the settings, and Forget Learned Words, in Word suggestions, erases the words
+: In the app, Reset to Defaults restores the settings, and Reset Learned Words, in Predictive Text, erases the words
   both keyboards have learned.
 
 ## Contact

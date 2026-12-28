@@ -2,10 +2,13 @@
 product: kbeasyreach
 kind: privacy
 description: KBEasyReach collects no data. What the keyboard and the app keep on your iPhone, and how to erase it.
-effective: December 26, 2026
+effective: December 28, 2026
 ---
 
 KBEasyReach collects no data. It has no account, ads, analytics or tracking, and no third-party code.
+
+**Names.** Version 1.4.1 renames some features this page describes: Word suggestions is now Predictive Text, Swipe typing is
+Slide to Type, Voice typing is Dictation, and Forget Learned Words is Reset Learned Words.
 
 **The keyboard** types without Full Access, and without it iOS gives the keyboard no network connection. It keeps only two
 things, on your iPhone:
@@ -24,13 +27,19 @@ words and keeps them in its own storage, with the limits above.
 your contacts' first and last names, which iOS offers every keyboard, to suggest them. It gets nothing else from your
 contacts and stores none of this, though a name you type is learned like any other word.
 
-**Voice typing** is optional, on iPhone Duo only, and needs Allow Full Access, which lets the keyboard write to
-the folder it shares with the app on your iPhone. A keyboard can't use the microphone, so the app listens for it: only after you tap the mic key, and
-only while you speak, with iOS's recording indicator on. Apple's speech recognition turns your speech into text on your
-iPhone. The audio isn't kept, and the text passes to the keyboard through the shared folder, and is erased from it once
-it's typed or the session ends. KBEasyReach never connects to the network, with Full Access or without; the first time,
-iOS may download Apple's Thai speech model. From version 1.4.0, it listens in the language of the keyboard you're using, so
-iOS may download Apple's English model too.
+**Voice typing**, called Dictation from version 1.4.1, is optional, on iPhone Duo only, and needs Allow Full Access. Apple's
+speech recognition turns your speech into text on your iPhone, and the audio isn't kept. The app, never the keyboard, asks
+for the microphone and speech recognition.
+
+- From version 1.4.1, the keyboard itself listens: only after you tap the microphone key, with iOS's recording indicator on. It
+  stops 2 seconds after you stop talking, after 8 seconds if you say nothing, or when you tap the key again, type or leave the
+  field. At all other times the microphone is off. The text goes straight into what you're typing.
+- In version 1.4.0 and earlier, the app listens for the keyboard: only after you tap the mic key, and only while you speak,
+  with iOS's recording indicator on. The text passes to the keyboard through the folder they share on your iPhone, and is
+  erased from it once it's typed or the session ends.
+
+KBEasyReach never connects to the network, with Full Access or without. The first time, iOS may download Apple's speech model
+for the language of the keyboard you're using: Thai or, from version 1.4.0, English.
 
 **Translate**, from version 1.3.0, is optional and off until you turn it on. When you tap Translate, the keyboard passes the
 text before the cursor to Apple's translation, which works on your iPhone. KBEasyReach keeps neither the text nor the
